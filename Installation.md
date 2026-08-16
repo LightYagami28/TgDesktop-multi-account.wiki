@@ -21,27 +21,34 @@
 
 ```bash
 sudo apt install -y python3 git curl
+```
 
-Get API credentials at my.telegram.org
+Get API credentials at [my.telegram.org](https://my.telegram.org)
 
-Setup
+## Setup
 
+```bash
 git clone https://github.com/LightYagami28/TgDesktop-multi-account.git
 cd TgDesktop-multi-account
+```
 
-Docker Installation
+## Docker Installation
 
 Docker will auto-install if missing. Manual install:
 
+```bash
 curl -fsSL https://get.docker.com -o get-docker.sh
 sudo sh get-docker.sh
 sudo usermod -aG docker $USER
 newgrp docker
+```
 
-Verify
+## Verify
 
+```bash
 python3 --version  # 3.7+
 docker --version
 git --version
+```
 
-All should return versions. You're ready!
+All should return versions. Ready to go! 🎉
